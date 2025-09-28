@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<div align="center">
+		<h1>Student Database Application</h1>
+		
+		<a href="/add-stu"><button>Add Student Details</button></a>
+		<a href="/view-stu"><button>Fetch Students Data</button></a>
+	</div>
+	
+	
+		<script th:if="${message}">
+	
+		alert("[[${message}]]")
+	</script>
+	</body>
+	
+</html>

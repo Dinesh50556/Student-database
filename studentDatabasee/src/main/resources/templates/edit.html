@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<div align="center">
+		<h1>Edit Student Details</h1>
+		<form action="/update" method="post">
+		<input type="hidden" name="id" th:value="${stu.id}">
+			Name:<input type="text" name="name" th:value="${stu.name}"><br><br>
+			Address:<input type="text" name="address" th:value="${stu.Address}"><br><br>
+			Education:<input type="text" name="education" th:value="${stu.Education}"><br><br>
+			Phone No:<input type="text" name="Phone_num" th:value="${stu.Phone_num}"><br><br>
+		
+			<br><br>
+			<button>Update</button>
+		</form>
+	</div>
+</body>
+</html>
